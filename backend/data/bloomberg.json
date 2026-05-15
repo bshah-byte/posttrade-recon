@@ -1,0 +1,99 @@
+{
+  "bloomberg_refdata": [
+    {
+      "bbg_id": "BBG000B9XRY4",
+      "isin": "US0378331005",
+      "cusip": "037833100",
+      "ticker": "AAPL US Equity",
+      "name": "Apple Inc",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US"
+    },
+    {
+      "bbg_id": "BBG00JG0FFZ2",
+      "isin": "US037833DX25",
+      "cusip": "037833DX2",
+      "ticker": "AAPL 4.45 05/06/44 Corp",
+      "name": "Apple Inc 4.45% Sr Notes due 2044",
+      "asset_class": "BOND",
+      "currency": "USD",
+      "country": "US",
+      "issue_date": "2024-05-06",
+      "issuer": "Apple Inc"
+    },
+    {
+      "bbg_id": "BBG00P3FCJ47",
+      "isin": "US58933YBE03",
+      "cusip": "58933YBE0",
+      "ticker": "MRK 3.40 03/07/29 Corp",
+      "name": "Merck & Co 3.40% Notes due 2029",
+      "asset_class": "BOND",
+      "currency": "USD",
+      "country": "US",
+      "issuer": "Merck & Co Inc"
+    },
+    {
+      "bbg_id": "BBG00R5T9F31",
+      "isin": "US26210C1045",
+      "cusip": "26210C104",
+      "ticker": "DUK US Equity",
+      "name": "Duke Energy Corp",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US"
+    },
+    {
+      "bbg_id": "BBG01HT6L1N5",
+      "isin": "US0010551028",
+      "cusip": "001055102",
+      "ticker": "AFRM US Equity",
+      "name": "Affirm Holdings Inc",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "first_traded_date": "2021-01-13"
+    },
+    {
+      "bbg_id": "BBG01M5VWWP1",
+      "isin": "BRPETRACNPR6",
+      "cusip": "P78332141",
+      "ticker": "PETR4 BZ Equity",
+      "name": "Petroleo Brasileiro SA",
+      "asset_class": "EQUITY",
+      "currency": "BRL",
+      "country": "BR"
+    },
+    {
+      "bbg_id": "BBG00H85GH82",
+      "isin": "US92826C8394",
+      "cusip": "92826C839",
+      "ticker": "VICI US Equity",
+      "name": "VICI Properties Inc",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US"
+    },
+    {
+      "bbg_id": "BBG000BPVD90",
+      "isin": "US00206R1023",
+      "cusip": "00206R102",
+      "ticker": "T US Equity",
+      "name": "AT&T Inc",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "last_corp_action": "2022-04-08"
+    },
+    {
+      "bbg_id": "BBG013W7FLR2",
+      "isin": "US9344231041",
+      "cusip": "934423104",
+      "ticker": "WBD US Equity",
+      "name": "Warner Bros Discovery Inc",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US"
+    }
+  ]
+}

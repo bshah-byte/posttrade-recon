@@ -1,0 +1,160 @@
+{
+  "trade_breaks": [
+    {
+      "break_id": "BRK-1042",
+      "captured_at": "2026-05-15T07:42:11Z",
+      "source_system": "CALYPSO",
+      "break_type": "SECURITY_NOT_FOUND",
+      "status": "OPEN",
+      "trade": {
+        "trade_id": "CAL-9928141",
+        "trade_date": "2026-05-14",
+        "settle_date": "2026-05-16",
+        "side": "BUY",
+        "quantity": 5000000,
+        "price": 102.34,
+        "currency": "USD",
+        "instrument_hint": "AAPL 4.45 05/06/44 Corp",
+        "isin_supplied": "US037833DX25",
+        "cusip_supplied": "037833DX2",
+        "counterparty": "GS",
+        "portfolio": "VRT-CREDIT-OPP"
+      },
+      "raw_error": "Security US037833DX25 not found in IVP master; trade cannot book.",
+      "expected_root_cause": "MISSING_RECORD"
+    },
+    {
+      "break_id": "BRK-1043",
+      "captured_at": "2026-05-15T08:11:06Z",
+      "source_system": "GENEVA",
+      "break_type": "SECURITY_NOT_FOUND",
+      "status": "OPEN",
+      "trade": {
+        "trade_id": "GEN-441026",
+        "trade_date": "2026-05-15",
+        "settle_date": "2026-05-17",
+        "side": "BUY",
+        "quantity": 250000,
+        "price": 51.20,
+        "currency": "BRL",
+        "instrument_hint": "PETR4 BZ Equity",
+        "isin_supplied": "BRPETRACNPR6",
+        "counterparty": "ITAU",
+        "portfolio": "VRT-EM-EQ"
+      },
+      "raw_error": "Instrument BRPETRACNPR6 unknown to security master.",
+      "expected_root_cause": "MISSING_RECORD"
+    },
+    {
+      "break_id": "BRK-1044",
+      "captured_at": "2026-05-15T08:25:48Z",
+      "source_system": "CALYPSO",
+      "break_type": "SECURITY_NOT_FOUND",
+      "status": "OPEN",
+      "trade": {
+        "trade_id": "CAL-9928209",
+        "trade_date": "2026-05-15",
+        "settle_date": "2026-05-17",
+        "side": "BUY",
+        "quantity": 12000,
+        "price": 24.18,
+        "currency": "USD",
+        "instrument_hint": "AFRM US Equity",
+        "isin_supplied": "US0010551028",
+        "counterparty": "MS",
+        "portfolio": "VRT-LONG-EQ"
+      },
+      "raw_error": "ISIN US0010551028 missing from security master; instrument first traded 2021-01-13 per Bloomberg.",
+      "expected_root_cause": "TIMING_RACE"
+    },
+    {
+      "break_id": "BRK-1045",
+      "captured_at": "2026-05-15T08:40:33Z",
+      "source_system": "ALADDIN",
+      "break_type": "SECURITY_NOT_FOUND",
+      "status": "OPEN",
+      "trade": {
+        "trade_id": "ALA-7741203",
+        "trade_date": "2026-05-15",
+        "settle_date": "2026-05-17",
+        "side": "SELL",
+        "quantity": 8000,
+        "price": 248.55,
+        "currency": "USD",
+        "instrument_hint": "TSLA US Equity",
+        "isin_supplied": "US88160R1014",
+        "counterparty": "JPM",
+        "portfolio": "VRT-LONG-EQ"
+      },
+      "raw_error": "TSLA position quantity off by factor of 3; security record stale.",
+      "expected_root_cause": "STOCK_SPLIT"
+    },
+    {
+      "break_id": "BRK-1046",
+      "captured_at": "2026-05-15T09:02:57Z",
+      "source_system": "GENEVA",
+      "break_type": "SECURITY_NOT_FOUND",
+      "status": "OPEN",
+      "trade": {
+        "trade_id": "GEN-441108",
+        "trade_date": "2026-05-15",
+        "settle_date": "2026-05-17",
+        "side": "BUY",
+        "quantity": 10000,
+        "price": 17.42,
+        "currency": "USD",
+        "instrument_hint": "WBD US Equity",
+        "isin_supplied": "US9344231041",
+        "counterparty": "BARC",
+        "portfolio": "VRT-LONG-EQ"
+      },
+      "raw_error": "Instrument US9344231041 not found; symbol WBD unknown.",
+      "expected_root_cause": "SPINOFF"
+    },
+    {
+      "break_id": "BRK-1047",
+      "captured_at": "2026-05-15T09:15:14Z",
+      "source_system": "CALYPSO",
+      "break_type": "SECURITY_NOT_FOUND",
+      "status": "OPEN",
+      "trade": {
+        "trade_id": "CAL-9928344",
+        "trade_date": "2026-05-15",
+        "settle_date": "2026-05-17",
+        "side": "BUY",
+        "quantity": 4000,
+        "price": 222.65,
+        "currency": "USD",
+        "instrument_hint": "SGEN US Equity",
+        "isin_supplied": "US81181C1045",
+        "counterparty": "CITI",
+        "portfolio": "VRT-EVENT-DRIVEN"
+      },
+      "raw_error": "Security US81181C1045 not found; ticker SGEN delisted.",
+      "expected_root_cause": "MERGER"
+    },
+    {
+      "break_id": "BRK-1048",
+      "captured_at": "2026-05-15T09:31:02Z",
+      "source_system": "ALADDIN",
+      "break_type": "SECURITY_NOT_FOUND",
+      "status": "OPEN",
+      "trade": {
+        "trade_id": "ALA-7741377",
+        "trade_date": "2026-05-15",
+        "settle_date": "2026-05-17",
+        "side": "BUY",
+        "quantity": 30000,
+        "price": 102.18,
+        "currency": "USD",
+        "instrument_hint": "DUK US Equity",
+        "isin_supplied": "US26210C1045",
+        "cusip_supplied": "26210C104",
+        "counterparty": "UBS",
+        "portfolio": "VRT-LONG-EQ"
+      },
+      "raw_error": "ISIN/CUSIP combination not found in master; possible identifier mismatch.",
+      "expected_root_cause": "IDENTIFIER_MISMATCH"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "corporate_actions": [
+    {
+      "id": "CA-2022-0408-T",
+      "issuer_isin": "US00206R1023",
+      "issuer_ticker": "T",
+      "type": "SPINOFF",
+      "effective_date": "2022-04-08",
+      "details": "AT&T Inc spun off WarnerMedia, merging with Discovery Inc to form Warner Bros Discovery (WBD). Ratio: 0.241917 WBD shares per T share.",
+      "child_isin": "US9344231041",
+      "child_ticker": "WBD"
+    },
+    {
+      "id": "CA-2022-0824-TSLA",
+      "issuer_isin": "US88160R1014",
+      "issuer_ticker": "TSLA",
+      "type": "STOCK_SPLIT",
+      "effective_date": "2022-08-24",
+      "details": "Tesla 3-for-1 forward stock split. Holders received 2 additional shares for each share owned.",
+      "ratio": "3:1"
+    },
+    {
+      "id": "CA-2024-0604-NVDA",
+      "issuer_isin": "US67066G1040",
+      "issuer_ticker": "NVDA",
+      "type": "STOCK_SPLIT",
+      "effective_date": "2024-06-10",
+      "details": "NVIDIA 10-for-1 forward stock split.",
+      "ratio": "10:1"
+    },
+    {
+      "id": "CA-2023-0331-PFE",
+      "issuer_isin": "US7170811035",
+      "issuer_ticker": "PFE",
+      "type": "MERGER",
+      "effective_date": "2023-12-14",
+      "details": "Pfizer completed acquisition of Seagen Inc; Seagen ISIN US81181C1045 delisted, holders received cash consideration.",
+      "target_isin": "US81181C1045",
+      "target_ticker": "SGEN"
+    }
+  ]
+}

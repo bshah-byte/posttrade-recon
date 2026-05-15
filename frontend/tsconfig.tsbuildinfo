@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/recommendationcard.tsx","./src/components/sourcepill.tsx","./src/components/statuspill.tsx","./src/components/traceviewer.tsx","./src/pages/approvals.tsx","./src/pages/architecture.tsx","./src/pages/breakdetail.tsx","./src/pages/dashboard.tsx"],"version":"5.9.3"}

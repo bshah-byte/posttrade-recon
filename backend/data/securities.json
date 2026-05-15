@@ -1,0 +1,86 @@
+{
+  "ivp_security_master": [
+    {
+      "internal_id": "SEC-001",
+      "isin": "US0378331005",
+      "cusip": "037833100",
+      "ticker": "AAPL",
+      "name": "Apple Inc",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "active": true
+    },
+    {
+      "internal_id": "SEC-002",
+      "isin": "US5949181045",
+      "cusip": "594918104",
+      "ticker": "MSFT",
+      "name": "Microsoft Corp",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "active": true
+    },
+    {
+      "internal_id": "SEC-003",
+      "isin": "US02079K3059",
+      "cusip": "02079K305",
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc Class A",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "active": true
+    },
+    {
+      "internal_id": "SEC-004",
+      "isin": "US00206R1023",
+      "cusip": "00206R102",
+      "ticker": "T",
+      "name": "AT&T Inc (pre-spinoff)",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "active": true,
+      "stale_as_of": "2022-04-08",
+      "note": "Record predates Warner Bros Discovery spinoff; needs adjustment"
+    },
+    {
+      "internal_id": "SEC-005",
+      "isin": "US88160R1014",
+      "cusip": "88160R101",
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "active": true,
+      "stale_as_of": "2022-08-24",
+      "note": "Pre 3-for-1 split record"
+    },
+    {
+      "internal_id": "SEC-006",
+      "isin": "US92826C8394",
+      "cusip": "92826C839",
+      "ticker": "VICI",
+      "name": "VICI Properties Inc",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "active": true
+    },
+    {
+      "internal_id": "SEC-007",
+      "isin": "US2462471035",
+      "cusip": "246247103",
+      "ticker": "DUK",
+      "name": "Duke Energy Corp (legacy identifier)",
+      "asset_class": "EQUITY",
+      "currency": "USD",
+      "country": "US",
+      "active": true,
+      "note": "Pre-2006 reorganization identifiers retained for legacy positions"
+    }
+  ]
+}
